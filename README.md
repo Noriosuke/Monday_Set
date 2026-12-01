@@ -8,6 +8,6 @@
 4. 通貨別のラフな方向性
 5. シナリオ分析（為替オプション市場を参考）
 
-毎週月曜7:52にClaudeが `weekly-review/` にノートを作り、Codexがチェックして結果をObsidianの保管庫に置きます（指示文は `codex/指示文.md`）。指摘はClaudeが確かめてノートに反映します。
+毎週月曜7:52にClaudeが `weekly-review/` にノートを作り、Codexがチェックして結果を手元の `weekly-review/codex/` に置きます（指示文は `codex/指示文.md`）。指摘はClaudeが確かめてノートに反映します。
 
 内容は公開情報からの推定で、売買の推奨ではありません。
